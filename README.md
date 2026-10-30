@@ -1,12 +1,12 @@
 <div align="center">
-  <a href="https://mowardan.vercel.app" target="_blank">
+  <a href="www.mowardan.tech" target="_blank">
     <img src="./hero.png" alt="Mohamed Amine Wardane Portfolio" width="100%" />
   </a>
 
   <br />
 
   <p align="right">
-    <a href="https://mowardan.vercel.app" target="_blank">
+    <a href="www.mowardan.tech" target="_blank">
       <strong>Learn more about me &rarr;</strong>
     </a>
   </p>
