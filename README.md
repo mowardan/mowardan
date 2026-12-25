@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.mowardan.tech" target="_blank">
-    <img src="./hero.png" alt="Mohamed Amine Wardane Portfolio" width="100%" />
+    <img src="./hero.png?v=2" alt="Mohamed Amine Wardane Portfolio" width="100%" />
   </a>
 
   <br />
